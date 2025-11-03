@@ -1,3 +1,10 @@
+# Receipt images
+input_images/*
+!input_images/README.md
+
+# Output data
+output_data.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
