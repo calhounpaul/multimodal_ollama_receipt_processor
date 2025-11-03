@@ -1,0 +1,32 @@
+{
+  "receipts": [
+    {
+      "receipt_number": 1,
+      "image_path": "input_images/receipt1.jpg",
+      "item_title": "Mechanical Keyboard - Cherry MX Brown (SKU: KB-2024-MX)",
+      "purchase_date": "01/15/2025",
+      "quantity": "3",
+      "unit_cost": "$89.99",
+      "raw_response": "ITEM_TITLE: Mechanical Keyboard - Cherry MX Brown (SKU: KB-2024-MX)\nPURCHASE_DATE: 01/15/2025\nQUANTITY: 3\nUNIT_COST: $89.99"
+    },
+    {
+      "receipt_number": 2,
+      "image_path": "input_images/receipt2.jpg",
+      "item_title": "27\" 4K Monitor - Dell UltraSharp (Model: U2723DE)",
+      "purchase_date": "01/18/2025",
+      "quantity": "2",
+      "unit_cost": "$549.00",
+      "raw_response": "ITEM_TITLE: 27\" 4K Monitor - Dell UltraSharp (Model: U2723DE)\nPURCHASE_DATE: 01/18/2025\nQUANTITY: 2\nUNIT_COST: $549.00"
+    },
+    {
+      "receipt_number": 3,
+      "image_path": "input_images/receipt3.jpg",
+      "item_title": "Wireless Mouse - Logitech MX Master 3S",
+      "purchase_date": "01/20/2025",
+      "quantity": "3",
+      "unit_cost": "$99.99",
+      "raw_response": "ITEM_TITLE: Wireless Mouse - Logitech MX Master 3S\nPURCHASE_DATE: 01/20/2025\nQUANTITY: 3\nUNIT_COST: $99.99"
+    }
+  ],
+  "total_receipts": 3
+}
